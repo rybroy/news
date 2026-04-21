@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<meta name="description" content="Свежие новости из мира технологий, бизнеса, спорта и развлечений">
+		<title>Hot news / Горячие новости</title>
+		<link rel="icon" type="image/png" href="assets/images/image.png">
+		<link rel="stylesheet" href="css/styles.css">
+		</head>
+
+		<body>
+			<header>
+				<div class="header-container">
+				<a href="index.html" class="logo">Hot news</a>
+				<nav aria-label="Навигация по сайту">
+					<ul class="nav-list">
+						<li><a href="index.html" class="nav-link active">Главная</a></li>
+						<li><a href="#" class="nav-link" data-category="world">Мир</a></li>
+						<li><a href="#" class="nav-link" data-category="business">Бизнес</a></li>
+						<li><a href="#" class="nav-link" data-category="technology">Технологии</a></li>
+						<li><a href="#" class="nav-link" data-category="sports">Спорт</a></li>
+						<li><a href="contacts.html" class="nav-link">Контакты</a></li>
+					</ul>
+					</nav>
+					<button id="theme-toggle" aria-label="Переключить тему">Сменить тему 🌙</button>
+				</div>
+			</header>
+
+			<main>
+				<div class="main-container">
+
+				<div class="search">
+					<input type="text" id="search-input" placeholder="Поиск новостей..." aria-label="Поиск по новостям">
+					<button id="search-btn" aria-label="Найти">Найти</button>
+					</div>
+
+				<div class="filters-categories">
+					<button class="category-btn active" data-category="all">Все</button>
+					<button class="category-btn" data-category="world">Мир</button>
+					<button class="category-btn" data-category="business">Бизнес</button>
+					<button class="category-btn" data-category="technology">Технологии</button>
+					<button class="category-btn" data-category="sports">Спорт</button>
+					</div>
+				
+				<!-- Состояние 1: Загрузка -->
+				<div id="loading" class="loading" hidden>
+					<p>Загрузка новостей...</p>
+				</div>
+				
+				<!-- Состояние 2: Ошибка -->
+				<div id="error" class="error" hidden>
+					<p>Ошибка загрузки</p>
+					<button id="retry-btn">Повторить</button>
+				</div>
+				
+				<!-- Состояние 3: Контент -->
+				<section id="news" class="news-feed" aria-live="polite" hidden>
+				</section>
+
+				<div class="pagination" id="pagination" hidden>
+      		<button id="load-more">Загрузить ещё</button>
+					</div>
+
+				</div>
+			</main>
+			<footer>
+				<p>&copy; 2026 Hot news. Все права защищены.</p>
+			</footer>
+
+			<script type="module" src="js/app.js" defer></script>
+		</body>
+	</html>
